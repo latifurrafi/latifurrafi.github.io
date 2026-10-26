@@ -14,9 +14,9 @@ classes: page-links-blue
 
 ### Course Coordinator & Teaching Assistant, AI Engineering Masterclass 2026
 
-*Daffodil AI Centre & Daffodil AI Club, Daffodil International University · Batch 01 · May 2026 to September 2026*
+*Artificial Intelligence Centre & Daffodil AI Club, Daffodil International University · Batch 01 · May 2026 to September 2026*
 
-Coordinated and taught Batch 01 of the AI Engineering Masterclass, a program delivered by the Daffodil AI Centre and the Daffodil AI Club under the Department of CSE.
+Coordinated and taught Batch 01 of the AI Engineering Masterclass, a program delivered by the Artificial Intelligence Centre and the Daffodil AI Club under the Department of CSE.
 
 **Responsibilities**
 
