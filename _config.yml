@@ -32,13 +32,13 @@ author:
   uri: "https://latifurrafi.github.io"
   email: "latifurrafi@gmail.com"
   github: latifurrafi
-  linkedin: md-latifur-rahman-rafi-b01089276
+  linkedin: md-latifur-rahman-rafi
   twitter: Rafi_Echoes
   # Optional (add when ready)
   # googlescholar: "https://scholar.google.com/citations?user=YOUR_ID"
 
 # Social sharing preview card (Open Graph / Twitter), relative to /images/
-og_image: og-image.jpg
+og_image: og-card.jpg
 
 # Search engine ownership verification (public tokens, safe to commit).
 # Rendered as meta tags by _includes/seo.html. Do not remove once verified.
@@ -50,7 +50,7 @@ twitter:
 
 github_username: latifurrafi
 x_username:
-linkedin_username: md-latifur-rahman-rafi-b01089276
+linkedin_username: md-latifur-rahman-rafi
 scholar_userid:
 semanticscholar_id:
 research_gate_profile:

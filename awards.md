@@ -8,9 +8,21 @@ classes: page-links-blue
 
 {% include base_path %}
 
-<p>Recognitions for leadership, organizing, and speaking contributions to AI and software engineering communities, at Daffodil International University and beyond.</p>
+<p>Recognitions for leadership, organizing, judging, and speaking contributions to AI and software engineering communities, at Daffodil International University and beyond.</p>
 
 <div class="awards-list">
+  <div class="award-item">
+    <div class="award-item__title">Organizer — Research Poster Competition 2026: From Ideas to Discovery</div>
+    <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Daffodil AI Club, Daffodil International University · 15 November 2026</div>
+  </div>
+  <div class="award-item">
+    <div class="award-item__title">Judge — Research Poster Competition 2026: From Ideas to Discovery</div>
+    <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Daffodil AI Club, Daffodil International University · 15 November 2026</div>
+  </div>
+  <div class="award-item">
+    <div class="award-item__title">Organizer — Panel Discussion: &ldquo;Beyond the Hype: Emerging Technologies Shaping Tomorrow&rdquo;</div>
+    <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Daffodil AI Club, Daffodil International University · 15 November 2026</div>
+  </div>
   <div class="award-item">
     <div class="award-item__title">Course Coordinator &amp; Teaching Assistant — AI Engineering Masterclass 2026 (Batch 01)</div>
     <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Daffodil AI Club, Daffodil International University · 19 September 2026</div>
