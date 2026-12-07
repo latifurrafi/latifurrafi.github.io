@@ -712,7 +712,7 @@ html[data-theme="dark"] .footer-social__img {
   padding: 0.55rem 1.15rem;
   border-radius: 8px;
   background: var(--global-link-color);
-  color: #fff !important;
+  color: var(--global-bg-color) !important;
   border: 1px solid var(--global-link-color);
   transition: opacity 0.15s ease;
 }
@@ -720,7 +720,7 @@ html[data-theme="dark"] .footer-social__img {
 .cv-download:hover,
 .cv-download:focus {
   opacity: 0.88;
-  color: #fff !important;
+  color: var(--global-bg-color) !important;
 }
 
 // Centered icon row at end of homepage
@@ -736,4 +736,187 @@ html[data-theme="dark"] .footer-social__img {
   width: 28px;
   height: 28px;
   display: block;
+}
+
+// -----------------------------
+// Home: highlights row, actions, status
+// -----------------------------
+.home-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+  margin: 1.4rem 0 1.1rem;
+}
+
+@media (max-width: 600px) {
+  .home-highlights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.home-highlight {
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  padding: 0.75rem 0.85rem;
+}
+
+.home-highlight__num {
+  display: block;
+  font-family: "Roboto Slab", serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--global-text-color);
+}
+
+.home-highlight__label {
+  display: block;
+  margin-top: 0.3rem;
+  font-family: "Roboto", sans-serif;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--global-text-color);
+  opacity: 0.78;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1rem;
+  margin: 0 0 1.6rem;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0.55rem 1.15rem;
+  border-radius: 8px;
+  border: 1px solid var(--global-border-color);
+  color: var(--global-text-color) !important;
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+
+.btn-outline:hover,
+.btn-outline:focus {
+  border-color: var(--global-link-color);
+}
+
+.home-actions .cv-download {
+  text-decoration: none;
+}
+
+.home-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: "Roboto", sans-serif;
+  font-size: 13.5px;
+  color: var(--global-text-color);
+  opacity: 0.78;
+}
+
+.home-status__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2e9e5b; // status accent; readable on both themes
+}
+
+// -----------------------------
+// Home: research questions
+// -----------------------------
+.research-questions {
+  margin: 0.6rem 0 0.4rem;
+}
+
+.rq {
+  padding: 0.1rem 0 0.1rem 0.95rem;
+  border-left: 2px solid var(--global-border-color);
+  margin-bottom: 1.05rem;
+}
+
+.research-questions .rq__q {
+  margin: 0 0 0.2rem;
+  font-family: "Roboto Slab", serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--global-text-color);
+}
+
+.research-questions .rq__a {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--global-text-color);
+}
+
+.rq__venue {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--global-link-color);
+  border-radius: 999px;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--global-link-color) !important;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.research-areas {
+  font-size: 13.5px;
+  color: var(--global-text-color);
+  opacity: 0.78;
+}
+
+.research-areas strong {
+  margin-right: 0.4rem;
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--global-text-color);
+}
+
+// -----------------------------
+// Publications: [C#] label, badges, legend
+// -----------------------------
+.pub-label {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.78em;
+  font-weight: 600;
+  color: var(--global-text-color);
+  opacity: 0.78;
+}
+
+.pub-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: -0.35rem 0 0.75rem;
+}
+
+.pub-badge {
+  padding: 0 0.55rem;
+  border: 1px solid var(--global-link-color);
+  border-radius: 999px;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--global-link-color);
+}
+
+.pub-legend {
+  font-size: 13.5px;
+  color: var(--global-text-color);
+  opacity: 0.78;
 }

@@ -27,8 +27,14 @@ author_profile: true
     {% endfor %}
   {% endfor %}
 {% else %}
+  <p class="pub-legend"><strong>Bold</strong> marks my name · [C] conference paper · newest first</p>
   {% for post in site.publications reversed %}
-    {% include archive-single.html %}
+    {% assign same_cat = site.publications | where: "category", post.category %}
+    {% assign pub_num = 0 %}
+    {% for p in same_cat %}{% if p.url == post.url %}{% assign pub_num = forloop.index %}{% endif %}{% endfor %}
+    {% assign pub_prefix = post.category | default: "p" | slice: 0 | upcase %}
+    {% capture pub_label %}{{ pub_prefix }}{{ pub_num }}{% endcapture %}
+    {% include archive-single.html pub_label=pub_label %}
   {% endfor %}
 {% endif %}
 

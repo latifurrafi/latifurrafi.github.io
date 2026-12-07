@@ -12,6 +12,32 @@ My service activities span AI research mentoring, technical community building, 
 
 <div class="service-content" markdown="1">
 
+### Research Poster Competition 2026: From Ideas to Discovery
+
+**Organizer & Judge** · Department of Computer Science & Engineering, Daffodil International University · 15 November 2026
+
+A Department of CSE student research competition led by the Artificial Intelligence Centre with support from the Daffodil AI Club, open to research in any area and giving students a platform to present their work as academic posters. The competition ran in two rounds, a preliminary round and a final, with 35 teams (110 participants) presenting their research on the final day.
+
+- **End-to-end organization:** Organized the competition end to end, from defining the format and opening the call for submissions, through the preliminary round, to final-day operations and results. Formally recognized with a Certificate of Appreciation as Organizer.
+- **Judging panels:** Coordinated two faculty judging panels of seven judges each, one for the preliminary round and one for the final, and managed the evaluation process across both rounds.
+- **Judging:** Served as a judge, evaluating student research posters. Formally recognized with a Certificate of Appreciation as Judge.
+
+---
+
+### Panel Discussion: "Beyond the Hype: Emerging Technologies Shaping Tomorrow"
+
+**Organizer** · Department of Computer Science & Engineering, Daffodil International University · 15 November 2026
+
+A panel discussion held alongside the Research Poster Competition 2026, led by the Artificial Intelligence Centre with support from the Daffodil AI Club. It brought together six panelists from academia and the maritime sector to separate lasting technological change from passing hype, and to examine what emerging technologies mean for research, education, industry, and entrepreneurship in Bangladesh.
+
+- **Organization:** Organized the panel discussion as part of the competition day. Formally recognized with a Certificate of Appreciation as Organizer.
+- **Question design:** Authored the full question set for the panel: twelve questions, two per panelist, each written around that panelist's distinct perspective, spanning research quality and interdisciplinary impact, departmental leadership, institutional technology strategy, the maritime sector and blue economy, women in STEM, and teaching and research practice.
+- **Themes:** The questions asked panelists how to tell a genuine research contribution from work that simply attaches "AI" or "deep learning" to claim novelty; how to measure research impact beyond publication counts; how AI coding tools are changing the role of CSE graduates; how university investment in an AI Centre or AR/VR Lab can deliver lasting value through academia-industry collaboration and startup incubation; which maritime technologies, such as smart ports, ship digital twins, and offshore IoT sensing, are deployable today; how women can step forward with confidence in research and leadership; and how Bangladeshi academia can produce world-class research under limits on compute, funding, and data.
+- **Link to the competition:** Several questions were tied directly to the day's poster competition, asking panelists how undergraduate posters like those presented can grow into graduate-level research and international journal or conference publications, and how young researchers can find meaningful problems rather than chase trendy topics.
+- **Panelists:** Prof. Dr. Md. Ahsan Habib; Prof. Dr. Maheen Islam; Prof. Dr. Sheak Rashed Haider Noori, Head, Department of CSE, Daffodil International University; Prof. Dr. Selina Sharmin and Prof. Dr. Sajeeb Saha, Department of CSE, Jagannath University; and Group Captain Mahfooz ur Rahman, Director of ICT, Bangladesh Maritime University.
+
+---
+
 ### AI Innovation Hackathon 2026: From Learning to Impact
 
 **Student Organizer & Problem Setter** · Department of Computer Science & Engineering, Daffodil International University · Daffodil Smart City, Birulia, Savar · 25 July 2026
@@ -36,8 +62,13 @@ A Department of CSE initiative led by the Artificial Intelligence Centre and see
 
 - Course Coordinator and Teaching Assistant: [AI Engineering Masterclass 2026](https://docs.google.com/document/d/1eMippcuLwi1zSme3w43ByQTkYsxjdau_fN6jpnGbtx8/edit?tab=t.0#heading=h.m1jksmpvtkh5), Batch 01, May to September 2026, Artificial Intelligence Centre & Daffodil AI Club, Daffodil International University.
 
-**Seminars**
+**Competitions**
 
+- Competition Organizer & Judge: Research Poster Competition 2026: From Ideas to Discovery *(35 teams, 110 participants)*, Department of CSE & Artificial Intelligence Centre, Daffodil International University, 2026.
+
+**Seminars & Panel Discussions**
+
+- Panel Discussion Organizer: Beyond the Hype: Emerging Technologies Shaping Tomorrow *(6 panelists)*, Department of CSE & Artificial Intelligence Centre, Daffodil International University, 2026.
 - Seminar Organizer: How to Choose a Research Topic & Start Research, Artificial Intelligence Centre, Daffodil International University, 2026.
 
 ---
