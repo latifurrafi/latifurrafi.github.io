@@ -81,6 +81,7 @@ A Department of CSE initiative led by the Artificial Intelligence Centre and see
 
 **Seminars & Webinars**
 
+- Speaker: AI: The Last 30 Days, A Monthly Update on the World of Artificial Intelligence, Daffodil International University, 2026.
 - Event Organizer: Daffodil AI Club Official Inauguration Ceremony, Daffodil International University, 2026.
 - Webinar Organizer: AI Engineering Masterclass, Daffodil International University, 2026.
 - Seminar Organizer: Digital Twin — Transforming the Future of Intelligent Systems, Daffodil International University, 2026.

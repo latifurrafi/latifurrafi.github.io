@@ -64,6 +64,10 @@ The work is organized around a few questions:
     <div class="news-item__text">Organized the panel discussion <a href="/service/#panel-discussion-beyond-the-hype-emerging-technologies-shaping-tomorrow">&ldquo;Beyond the Hype: Emerging Technologies Shaping Tomorrow&rdquo;</a> with six panelists from academia and the maritime sector, and authored its full question set.</div>
   </div>
   <div class="news-item">
+    <div class="news-item__date">Oct 14, 2026</div>
+    <div class="news-item__text">Resource person and speaker for the masterclass and seminar <a href="/service/">&ldquo;AI: The Last 30 Days&rdquo;</a>, a monthly briefing for students on the latest developments in AI.</div>
+  </div>
+  <div class="news-item">
     <div class="news-item__date">Sep 23, 2026</div>
     <div class="news-item__text">Our paper on calibrated and explainable credit-risk assessment was <a href="/publications/">accepted at IEEE i-COSTE 2026</a>.</div>
   </div>

@@ -24,6 +24,10 @@ classes: page-links-blue
     <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Artificial Intelligence Centre, Daffodil International University · 15 November 2026</div>
   </div>
   <div class="award-item">
+    <div class="award-item__title">Resource Person &amp; Speaker — Masterclass &amp; Seminar: &ldquo;AI: The Last 30 Days&rdquo;</div>
+    <div class="award-item__meta">Certificate of Appreciation · Daffodil AI Club &amp; Artificial Intelligence Centre, Daffodil International University · 14 October 2026</div>
+  </div>
+  <div class="award-item">
     <div class="award-item__title">Course Coordinator &amp; Teaching Assistant — AI Engineering Masterclass 2026 (Batch 01)</div>
     <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Daffodil AI Club, Daffodil International University · 19 September 2026</div>
   </div>
