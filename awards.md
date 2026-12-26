@@ -12,6 +12,10 @@ classes: page-links-blue
 
 <div class="awards-list">
   <div class="award-item">
+    <div class="award-item__title">Judge — International AI Builders Congress 2026</div>
+    <div class="award-item__meta">Certificate of Appreciation · CloudCamp Bangladesh &amp; Daffodil International University · 26 December 2026</div>
+  </div>
+  <div class="award-item">
     <div class="award-item__title">Organizer — Research Poster Competition 2026: From Ideas to Discovery</div>
     <div class="award-item__meta">Certificate of Appreciation · Department of CSE &amp; Artificial Intelligence Centre, Daffodil International University · 15 November 2026</div>
   </div>

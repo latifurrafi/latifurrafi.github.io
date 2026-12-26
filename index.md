@@ -56,6 +56,10 @@ The work is organized around a few questions:
 
 <div class="news-list">
   <div class="news-item">
+    <div class="news-item__date">Dec 26, 2026</div>
+    <div class="news-item__text">Judged AI products at the Global Showcase of the <a href="/service/#international-ai-builders-congress-2026">International AI Builders Congress 2026</a>, organized by CloudCamp Bangladesh and co-organized by DIU, where the top 2,100 of 6,500+ registered builders presented live. The Daffodil AI Club joined as an official Club Partner.</div>
+  </div>
+  <div class="news-item">
     <div class="news-item__date">Nov 15, 2026</div>
     <div class="news-item__text">Organized and judged the <a href="/service/#research-poster-competition-2026-from-ideas-to-discovery">Research Poster Competition 2026: From Ideas to Discovery</a>, led by the Artificial Intelligence Centre, with 35 teams (110 participants) presenting in the final.</div>
   </div>

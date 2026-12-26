@@ -12,6 +12,17 @@ My service activities span AI research mentoring, technical community building, 
 
 <div class="service-content" markdown="1">
 
+### International AI Builders Congress 2026
+
+**Judge & Club Partner Representative** · CloudCamp Bangladesh, co-organized by Daffodil International University · Daffodil Smart City, Birulia, Savar · 26 December 2026
+
+A congress organized by CloudCamp Bangladesh and co-organized by Daffodil International University to build a generation of AI builders in Bangladesh who turn ideas into working AI products for health, agriculture, finance, education, climate, and governance. More than 6,500 participants from over 1,100 teams registered and trained as AI-native builders over six months, and the top 2,100 builders showcased their products live on Congress Day.
+
+- **Judging:** Served on the judging panel, evaluating the AI products presented at the Global Showcase. Formally recognized with a Certificate of Appreciation as Judge.
+- **Club partnership:** Invited by CloudCamp Bangladesh to represent the Daffodil AI Club, an official Club Partner of the Congress.
+
+---
+
 ### Research Poster Competition 2026: From Ideas to Discovery
 
 **Organizer & Judge** · Department of Computer Science & Engineering, Daffodil International University · 15 November 2026
@@ -74,6 +85,10 @@ A Department of CSE initiative led by the Artificial Intelligence Centre and see
 ---
 
 ### Daffodil AI Club — President (2026 – 2027)
+
+**Partnerships**
+
+- Club Partner Representative: International AI Builders Congress 2026 *(6,500+ registered participants)*, CloudCamp Bangladesh & Daffodil International University, 2026.
 
 **Competitions**
 
