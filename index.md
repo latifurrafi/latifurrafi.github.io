@@ -6,7 +6,7 @@ author_profile: true
 author: "Md. Latifur Rahman Rafi"
 ---
 
-Md. Latifur Rahman Rafi is a final-year Computer Science and Engineering student at Daffodil International University, an AI researcher, and President of the [Artificial Intelligence Centre and Daffodil AI Club](/service/).
+Md. Latifur Rahman Rafi is a final-year Computer Science and Engineering student majoring in Artificial Intelligence at Daffodil International University. He is an AI researcher and President of the [Artificial Intelligence Centre and Daffodil AI Club](/service/).
 
 <div class="home-highlights">
   <div class="home-highlight"><span class="home-highlight__num">5</span><span class="home-highlight__label">IEEE conference papers accepted, 4 as first author</span></div>
@@ -57,7 +57,7 @@ The work is organized around a few questions:
 <div class="news-list">
   <div class="news-item">
     <div class="news-item__date">Dec 26, 2026</div>
-    <div class="news-item__text">Judged AI products at the Global Showcase of the <a href="/service/#international-ai-builders-congress-2026">International AI Builders Congress 2026</a>, organized by CloudCamp Bangladesh and co-organized by DIU, where the top 2,100 of 6,500+ registered builders presented live. The Daffodil AI Club joined as an official Club Partner.</div>
+    <div class="news-item__text">Judged AI products at the Global Showcase of the <a href="https://cloudcampbd.com/ai-builders-congress">International AI Builders Congress 2026</a>, organized by CloudCamp Bangladesh and co-organized by DIU, where the top 2,100 of 6,500+ registered builders presented live. The Daffodil AI Club joined as an official Club Partner.</div>
   </div>
   <div class="news-item">
     <div class="news-item__date">Nov 15, 2026</div>
@@ -78,17 +78,5 @@ The work is organized around a few questions:
   <div class="news-item">
     <div class="news-item__date">Sep 19, 2026</div>
     <div class="news-item__text">Completed Batch 01 of the <a href="/teaching/">AI Engineering Masterclass</a> as Course Coordinator and Teaching Assistant.</div>
-  </div>
-  <div class="news-item">
-    <div class="news-item__date">Aug 25, 2026</div>
-    <div class="news-item__text">Invited speaker on DevOps and Software Engineering at the <a href="https://www.linkedin.com/company/techarenax/">TechArenaX</a> Internship Program session.</div>
-  </div>
-  <div class="news-item">
-    <div class="news-item__date">Aug 18, 2026</div>
-    <div class="news-item__text">Completed a one-year term as <a href="/teaching/">Teaching Assistant for Ostad's Mastering DevOps program</a>.</div>
-  </div>
-  <div class="news-item">
-    <div class="news-item__date">Jul 25, 2026</div>
-    <div class="news-item__text">Served as Student Organizer and Problem Setter for the <a href="/service/">AI Innovation Hackathon 2026</a>, a 108-team competition seed-funded by the World AI Alliance.</div>
   </div>
 </div>
