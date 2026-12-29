@@ -6,7 +6,7 @@ author_profile: true
 author: "Md. Latifur Rahman Rafi"
 ---
 
-Md. Latifur Rahman Rafi is a final-year Computer Science and Engineering student majoring in Artificial Intelligence at Daffodil International University. He is an AI researcher and President of the [Artificial Intelligence Centre and Daffodil AI Club](/service/).
+Md. Latifur Rahman Rafi is a final-year Computer Science and Engineering student majoring in Artificial Intelligence at Daffodil International University. He is an AI researcher, Founding President of the [Artificial Intelligence Centre](/service/), and President of the [Daffodil AI Club](/service/).
 
 <div class="home-highlights">
   <div class="home-highlight"><span class="home-highlight__num">5</span><span class="home-highlight__label">IEEE conference papers accepted, 4 as first author</span></div>

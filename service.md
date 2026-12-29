@@ -6,7 +6,7 @@ author_profile: true
 classes: page-links-blue
 ---
 
-My service activities span AI research mentoring, technical community building, and student engagement in artificial intelligence at Daffodil International University. I began as Founding Organizing Secretary of both the Artificial Intelligence Centre and Daffodil AI Club, and have since grown into the role of President of both.
+My service activities span AI research mentoring, technical community building, and student engagement in artificial intelligence at Daffodil International University. I am the Founding President of the Artificial Intelligence Centre. At the Daffodil AI Club, I began as Founding Organizing Secretary and have since grown into the role of President.
 
 ---
 
@@ -63,7 +63,7 @@ A Department of CSE initiative led by the Artificial Intelligence Centre and see
 
 ---
 
-### Artificial Intelligence Centre — President (2026 – 2027)
+### Artificial Intelligence Centre — Founding President (2026 – 2027)
 
 **Research Mentoring**
 
