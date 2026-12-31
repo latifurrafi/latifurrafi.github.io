@@ -21,9 +21,9 @@ Md. Latifur Rahman Rafi is a final-year Computer Science and Engineering student
   <span class="home-status"><span class="home-status__dot" aria-hidden="true"></span>Open to AI research and engineering roles</span>
 </div>
 
-His research focuses on large language models and retrieval-augmented generation, with an emphasis on building AI systems that are more reliable and efficient through hallucination mitigation, confidence-aware generation, efficient retrieval, context optimization, and adaptive RAG architectures.
+His research focuses on large language models and retrieval-augmented generation, with an emphasis on building AI systems that are more reliable and efficient through hallucination mitigation, confidence-aware generation, efficient retrieval, selective query rewriting, context optimization, and adaptive RAG architectures.
 
-His undergraduate thesis, supervised by [Prof. Dr. Fernaz Narin Nur](https://scholar.google.com/citations?user=2D3mKUYAAAAJ&hl=en), explores retrieval-augmented generation and hallucination mitigation in LLMs, focusing on improving the reliability and confidence of generated responses. His research has also led to [five papers accepted at IEEE conferences, ICEFronT 2026, i-COSTE 2026, and ICCIT 2026](/publications/), including four as first author.
+His undergraduate thesis, supervised by [Prof. Dr. Fernaz Narin Nur](https://scholar.google.com/citations?user=2D3mKUYAAAAJ&hl=en), studies when query rewriting actually helps retrieval-augmented generation. It learns to predict, from the first retrieval alone, whether rewriting a question will improve the evidence found, so the extra LLM call is made only when it is likely to pay off. His research has also led to [five papers accepted at IEEE conferences, ICEFronT 2026, i-COSTE 2026, and ICCIT 2026](/publications/), including four as first author.
 
 Alongside research, he leads AI seminars, workshops, competitions, and student research initiatives through the Artificial Intelligence Centre and Daffodil AI Club, and served as a Teaching Assistant for [Ostad](https://ostad.app/en)'s Mastering DevOps program from 2025 to 2026.
 
@@ -46,11 +46,11 @@ The work is organized around a few questions:
   </div>
   <div class="rq">
     <p class="rq__q">When is retrieval worth its cost, and how much context does a model need?</p>
-    <p class="rq__a">Ongoing work on deciding when retrieval and query rewriting actually help, and on keeping answer quality high as context grows, particularly when key evidence sits mid-context.</p>
+    <p class="rq__a">Thesis work learns to predict, from the first retrieval alone, when rewriting a question will improve retrieval, so the extra LLM call is made only when it pays off. Ongoing work also aims to keep answer quality high as context grows, particularly when key evidence sits mid-context.</p>
   </div>
 </div>
 
-<p class="research-areas"><strong>Areas</strong> Retrieval-Augmented Generation · LLM Reliability · Hallucination Mitigation · Uncertainty &amp; Abstention · Context Optimization</p>
+<p class="research-areas"><strong>Areas</strong> Retrieval-Augmented Generation · LLM Reliability · Hallucination Mitigation · Uncertainty &amp; Abstention · Query Rewriting · Context Optimization</p>
 
 ### News
 
